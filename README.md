@@ -19,7 +19,7 @@
 
 | 항목 | 요구사항 |
 |---|---|
-| 제품 | CYNEX AI 데스크탑 (Intel Arc Pro B70 32GB 탑재) |
+| 제품 | CYNEX AI 데스크탑 (INTEL CPU + Intel Arc Pro B70 32GB 탑재) |
 | 운영체제 | Windows 11 |
 | 인터넷 | 첫 설치 시 필요 (모델 약 22GB 다운로드) |
 | 디스크 여유 공간 | 약 40GB 이상 권장 |
@@ -55,7 +55,7 @@
 
 ## 📞 문의
 
-설치·사용 중 문제가 있으면 **구매처(CYNEX)** 로 문의해 주세요.
+설치·사용 중 문제가 있으면 **jinuman@cynex.co.kr** 로 문의해 주세요.
 
 ---
 © 2026 CYNEX. All rights reserved.
